@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.hargun.bfhl.service.impl.BfhlServiceImplTest
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.hargun.bfhl.service.impl.BfhlServiceImplTest
